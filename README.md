@@ -7,7 +7,7 @@ Supports images, audio and video embeddings, and Leaflet TileLayer/geojson overl
 </p>
 
 ## Live links (replace with your own)
-- Leaflet Map https://handsondataviz.github.io/leaflet-storymaps-with-google-sheets/](https://mattsilvagit.github.io/leaflet-storymaps-with-google-sheets-2/
+- Leaflet Map https://mattsilvagit.github.io/leaflet-storymaps-with-google-sheets-2/
 - Google Sheets template https://docs.google.com/spreadsheets/d/1E-bTU4IPKN92Osash5MOz3Q8i4mXv9rbaGiJnXiLJxY/edit?gid=0#gid=0
 
 ## Create Your Own
